@@ -1,4 +1,4 @@
-const CACHE_NAME = 'autodiagnostix-ios-v1';
+const CACHE_NAME = 'autodiagnostix-ios-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
